@@ -1,8 +1,8 @@
 ##Intro
-We'd like NextGIS Mobile to be available in your language. Consider making your contribution and joining the translation team! Send us a note at ```info@nextgis.com``` if you'd like to join and let us know what language you can maintain.
+We'd like NextGIS Mobile to be available in your language. Consider making your contribution and joining the translation team! If you'd like to join send us a note at ```info@nextgis.com``` and let us know what language you can maintain.
 
 ##Translating
-You can send us translations via Github (prefered) or download master (English) files below, translate them and send them back to us by e-mail.
+You can send us translations via pull-requests at Github (prefered) or download master (English) files below, translate them and send them back to us by e-mail.
 
 If your language is not among listed here, feel free to add the files you need yourselves. Follow the naming convention according to (ISO 639-1)[https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes]. If you are translating for dialect follow this pattern: ```-pt-rBR```, i.e. -[2 chars for language]-[1 char 'r'][2 chars COUNTRY].
 
