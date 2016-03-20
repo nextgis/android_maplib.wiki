@@ -1,7 +1,10 @@
-==Intro==
+##Intro
 We'd like NextGIS Mobile to be available in your language. Consider making your contribution and joining the translation team! Send us a note at ```info@nextgis.com``` if you'd like to join and let us know what language you can maintain.
 
-==Languages==
+##Translating
+
+
+##Languages
 
 Main (en, English)
 
