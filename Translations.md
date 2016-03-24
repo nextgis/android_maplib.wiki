@@ -4,6 +4,13 @@ We'd like NextGIS Mobile to be available in your language. Consider making your 
 ##Translating
 You can send us translations via pull-requests at Github (prefered) or download master (English) files below, translate them and send them back to us by e-mail.
 
+Here is short walk-through:
+
+0. Find the file you'd like to contribute translations too.
+1. Start editing, make edits
+2. Press 'Propose file change' after you're done.
+3. Press 'Create pull request'
+
 If your language is not among listed here, feel free to add the files you need yourselves. Follow the naming convention according to (ISO 639-1)[https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes]. If you are translating for dialect follow this pattern: ```-pt-rBR```, i.e. -[2 chars for language]-[1 char 'r'][2 chars COUNTRY].
 
 ##Languages
