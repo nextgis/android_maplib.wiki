@@ -11,7 +11,7 @@ Here is short walk-through:
 2. Press 'Propose file change' after you're done.
 3. Press 'Create pull request'
 
-If your language is not among listed here, feel free to add the files you need yourselves. Follow the naming convention according to (ISO 639-1)[https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes]. If you are translating for dialect follow this pattern: ```-pt-rBR```, i.e. -[2 chars for language]-[1 char 'r'][2 chars COUNTRY].
+If your language is not among listed here, feel free to add the files you need yourself. Follow the naming convention according to (ISO 639-1)[https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes]. If you are translating for dialect follow this pattern: ```-pt-rBR```, i.e. -[2 chars for language]-[1 char 'r'][2 chars COUNTRY].
 
 ##Languages
 
@@ -39,10 +39,12 @@ Master (en, English)
 * https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-pt-rBR/strings.xml
 * https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-pt-rBR/arrays.xml
 
--uk (Ukrainian)
+-de (German)
 
-* https://github.com/nextgis/android_gisapp/blob/master/app/src/main/res/values-uk/strings.xml
-* https://github.com/nextgis/android_gisapp/blob/master/app/src/main/res/values-uk/arrays.xml
-* https://github.com/nextgis/android_maplib/blob/master/src/main/res/values-uk/strings.xml
-* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-uk/strings.xml
-* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-uk/arrays.xml
+* https://github.com/nextgis/android_gisapp/blob/master/app/src/main/res/values-de/strings.xml
+* https://github.com/nextgis/android_gisapp/blob/master/app/src/main/res/values-de/arrays.xml (None yet, please create)
+* https://github.com/nextgis/android_maplib/blob/master/src/main/res/values-uk/strings.xml (None yet, please create)
+* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-uk/strings.xml (None yet, please create)
+* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-uk/arrays.xml (None yet, please create)
+
+-
