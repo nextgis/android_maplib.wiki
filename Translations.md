@@ -42,18 +42,18 @@ Master (en, English)
 -ja (Japanese)
 
 * https://github.com/nextgis/android_gisapp/blob/master/app/src/main/res/values-ja/strings.xml
-* https://github.com/nextgis/android_gisapp/blob/master/app/src/main/res/values-ja/arrays.xml
-* https://github.com/nextgis/android_maplib/blob/master/src/main/res/values-ja/strings.xml
-* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-ja/strings.xml
-* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-ja/arrays.xml
+* https://github.com/nextgis/android_gisapp/blob/master/app/src/main/res/values-ja/arrays.xml (None yet, please create)
+* https://github.com/nextgis/android_maplib/blob/master/src/main/res/values-ja/strings.xml (None yet, please create)
+* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-ja/strings.xml (None yet, please create)
+* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-ja/arrays.xml (None yet, please create)
 
 -hi (Hindi)
 
 * https://github.com/nextgis/android_gisapp/blob/master/app/src/main/res/values-hi/strings.xml
-* https://github.com/nextgis/android_gisapp/blob/master/app/src/main/res/values-hi/arrays.xml
-* https://github.com/nextgis/android_maplib/blob/master/src/main/res/values-hi/strings.xml
-* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-hi/strings.xml
-* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-hi/arrays.xml
+* https://github.com/nextgis/android_gisapp/blob/master/app/src/main/res/values-hi/arrays.xml (None yet, please create)
+* https://github.com/nextgis/android_maplib/blob/master/src/main/res/values-hi/strings.xml (None yet, please create)
+* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-hi/strings.xml (None yet, please create)
+* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-hi/arrays.xml (None yet, please create)
 
 -de (German)
 
@@ -62,5 +62,3 @@ Master (en, English)
 * https://github.com/nextgis/android_maplib/blob/master/src/main/res/values-uk/strings.xml (None yet, please create)
 * https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-uk/strings.xml (None yet, please create)
 * https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-uk/arrays.xml (None yet, please create)
-
--
