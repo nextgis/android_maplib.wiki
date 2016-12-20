@@ -2,7 +2,7 @@
 We'd like NextGIS Mobile to be available in your language. Consider making your contribution and joining the translation team! If you'd like to join send us a note at ```info@nextgis.com``` and let us know what language you can maintain.
 
 ##Translating
-You can send us translations via pull-requests at Github (prefered) or download master (English) files below, translate them and send them back to us by e-mail.
+You can send us translations via pull-requests at Github (prefered) or download master (English) files below, translate them and send them back to us by e-mail. There is no need to translate values with flag ```translatable="false"```
 
 Here is short walk-through:
 
@@ -18,7 +18,6 @@ If your language is not among listed here, feel free to add the files you need y
 Master (en, English)
 
 * https://github.com/nextgis/android_gisapp/blob/master/app/src/main/res/values/strings.xml
-* https://github.com/nextgis/android_gisapp/blob/master/app/src/main/res/values/arrays.xml
 * https://github.com/nextgis/android_maplib/blob/master/src/main/res/values/strings.xml
 * https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values/strings.xml
 * https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values/arrays.xml
@@ -26,7 +25,6 @@ Master (en, English)
 -ru (Russian)
 
 * https://github.com/nextgis/android_gisapp/blob/master/app/src/main/res/values-ru/strings.xml
-* https://github.com/nextgis/android_gisapp/blob/master/app/src/main/res/values-ru/arrays.xml
 * https://github.com/nextgis/android_maplib/blob/master/src/main/res/values-ru/strings.xml
 * https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-ru/strings.xml
 * https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-ru/arrays.xml
@@ -34,15 +32,13 @@ Master (en, English)
 -pt-rBR (Brazilian Portuguese)
 
 * https://github.com/nextgis/android_gisapp/blob/master/app/src/main/res/values-pt-rBR/strings.xml
-* https://github.com/nextgis/android_gisapp/blob/master/app/src/main/res/values-pt-rBR/arrays.xml
-* https://github.com/nextgis/android_maplib/blob/master/src/main/res/values-pt-rBR/strings.xml
-* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-pt-rBR/strings.xml
-* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-pt-rBR/arrays.xml
+* https://github.com/nextgis/android_maplib/blob/master/src/main/res/values-pt-rBR/strings.xml (Not translated)
+* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-pt-rBR/strings.xml (Not translated)
+* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-pt-rBR/arrays.xml (Not translated)
 
 -ja (Japanese)
 
 * https://github.com/nextgis/android_gisapp/blob/master/app/src/main/res/values-ja/strings.xml
-* https://github.com/nextgis/android_gisapp/blob/master/app/src/main/res/values-ja/arrays.xml (None yet, please create)
 * https://github.com/nextgis/android_maplib/blob/master/src/main/res/values-ja/strings.xml (None yet, please create)
 * https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-ja/strings.xml (None yet, please create)
 * https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-ja/arrays.xml (None yet, please create)
@@ -50,7 +46,6 @@ Master (en, English)
 -hi (Hindi)
 
 * https://github.com/nextgis/android_gisapp/blob/master/app/src/main/res/values-hi/strings.xml
-* https://github.com/nextgis/android_gisapp/blob/master/app/src/main/res/values-hi/arrays.xml (None yet, please create)
 * https://github.com/nextgis/android_maplib/blob/master/src/main/res/values-hi/strings.xml (None yet, please create)
 * https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-hi/strings.xml (None yet, please create)
 * https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-hi/arrays.xml (None yet, please create)
@@ -58,7 +53,20 @@ Master (en, English)
 -de (German)
 
 * https://github.com/nextgis/android_gisapp/blob/master/app/src/main/res/values-de/strings.xml
-* https://github.com/nextgis/android_gisapp/blob/master/app/src/main/res/values-de/arrays.xml (None yet, please create)
-* https://github.com/nextgis/android_maplib/blob/master/src/main/res/values-uk/strings.xml (None yet, please create)
-* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-uk/strings.xml (None yet, please create)
-* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-uk/arrays.xml (None yet, please create)
+* https://github.com/nextgis/android_maplib/blob/master/src/main/res/values-de/strings.xml (None yet, please create)
+* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-de/strings.xml (None yet, please create)
+* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-de/arrays.xml (None yet, please create)
+
+-cs (Czech)
+
+* https://github.com/nextgis/android_gisapp/blob/master/app/src/main/res/values-cs/strings.xml
+* https://github.com/nextgis/android_maplib/blob/master/src/main/res/values-cs/strings.xml
+* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-cs/strings.xml
+* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-cs/arrays.xml (Created, not translated)
+
+-uk (Ukranian)
+
+* https://github.com/nextgis/android_gisapp/blob/master/app/src/main/res/values-uk/strings.xml
+* https://github.com/nextgis/android_maplib/blob/master/src/main/res/values-uk/strings.xml
+* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-uk/strings.xml
+* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-uk/arrays.xml
