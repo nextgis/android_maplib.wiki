@@ -2,7 +2,7 @@
 We'd like NextGIS Mobile to be available in your language. Consider making your contribution and joining the translation team! If you'd like to join send us a note at ```info@nextgis.com``` and let us know what language you can maintain.
 
 ##Translating
-You can send us translations via pull-requests at Github (prefered) or download master (English) files below, translate them and send them back to us by e-mail. There is no need to translate values with flag ```translatable="false"```
+You can send us translations via pull-requests at Github (prefered) or download master (English) files below, translate them and send them back to us by e-mail. There is no need to translate values with flag ```translatable="false"```, just delete these strings. Please escape apostrophes with backslash ```\``` like this ```Le réseau n\'est pas disponible```
 
 Here is short walk-through:
 
@@ -46,32 +46,32 @@ Master (en, English)
 -ja (Japanese)
 
 * https://github.com/nextgis/android_gisapp/blob/master/app/src/main/res/values-ja/strings.xml
-* https://github.com/nextgis/android_maplib/blob/master/src/main/res/values-ja/strings.xml (None yet, please create)
-* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-ja/strings.xml (None yet, please create)
-* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-ja/arrays.xml (None yet, please create)
+* https://github.com/nextgis/android_maplib/blob/master/src/main/res/values-ja/strings.xml (Not translated)
+* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-ja/strings.xml (Not translated)
+* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-ja/arrays.xml (Not translated)
 
 -hi (Hindi)
 
 * https://github.com/nextgis/android_gisapp/blob/master/app/src/main/res/values-hi/strings.xml
-* https://github.com/nextgis/android_maplib/blob/master/src/main/res/values-hi/strings.xml (None yet, please create)
-* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-hi/strings.xml (None yet, please create)
-* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-hi/arrays.xml (None yet, please create)
+* https://github.com/nextgis/android_maplib/blob/master/src/main/res/values-hi/strings.xml (Not translated)
+* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-hi/strings.xml (Not translated)
+* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-hi/arrays.xml (Not translated)
 
 -de (German)
 
 * https://github.com/nextgis/android_gisapp/blob/master/app/src/main/res/values-de/strings.xml
-* https://github.com/nextgis/android_maplib/blob/master/src/main/res/values-de/strings.xml (None yet, please create)
-* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-de/strings.xml (None yet, please create)
-* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-de/arrays.xml (None yet, please create)
+* https://github.com/nextgis/android_maplib/blob/master/src/main/res/values-de/strings.xml (Not translated)
+* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-de/strings.xml (Not translated)
+* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-de/arrays.xml (Not translated)
 
 -cs (Czech)
 
 * https://github.com/nextgis/android_gisapp/blob/master/app/src/main/res/values-cs/strings.xml
 * https://github.com/nextgis/android_maplib/blob/master/src/main/res/values-cs/strings.xml
 * https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-cs/strings.xml
-* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-cs/arrays.xml (Created, not translated)
+* https://github.com/nextgis/android_maplibui/blob/master/src/main/res/values-cs/arrays.xml (Not translated)
 
--uk (Ukranian)
+-uk (Ukrainian)
 
 * https://github.com/nextgis/android_gisapp/blob/master/app/src/main/res/values-uk/strings.xml
 * https://github.com/nextgis/android_maplib/blob/master/src/main/res/values-uk/strings.xml
