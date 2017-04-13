@@ -1,7 +1,7 @@
-##Intro
+## Intro
 We'd like NextGIS Mobile to be available in your language. Consider making your contribution and joining the translation team! If you'd like to join send us a note at ```info@nextgis.com``` and let us know what language you can maintain.
 
-##Translating
+## Translating
 You can send us translations via pull-requests at Github (prefered) or download master (English) files below, translate them and send them back to us by e-mail. There is no need to translate values with flag ```translatable="false"```, just delete these strings. Please escape apostrophes with backslash ```\``` like this ```Le réseau n\'est pas disponible```
 
 Here is short walk-through:
@@ -13,7 +13,7 @@ Here is short walk-through:
 
 If your language is not among listed here, feel free to add the files you need yourself. Follow the naming convention according to (ISO 639-1)[https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes]. If you are translating for dialect follow this pattern: ```-pt-rBR```, i.e. -[2 chars for language]-[1 char 'r'][2 chars COUNTRY].
 
-##Languages
+## Languages
 
 Master (en, English)
 
